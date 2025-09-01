@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>You're Invited — Special Event</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+
+    <!-- Internal Navigation -->
+    <nav class="event-nav">
+      <ul>
+        <li><a href="#details-heading">Event Details</a></li>
+        <li><a href="#speaker-section">Speaker</a></li>
+        <li><a href="#venue-section">Venue</a></li>
+        <li><a href="#rsvp-section">RSVP</a></li>
+      </ul>
+    </nav>
+
+    <!-- Header / Hero -->
+    <header class="card hero">
+      <div class="hero-left">
+        <h1 id="event-title" class="title">Tech Innovators Conference</h1>
+        <p id="event-tagline" class="tagline">Where tech pioneers connect to shape the future.</p>
+      </div>
+
+      <div class="tiles">
+        <div class="tile count card">
+          <div class="tile-label">Event Date & Time</div>
+          <div id="countdown" class="tile-value">Dec 24, 2025 09:00 AM</div>
+        </div>
+        <div class="tile loc card">
+          <div class="tile-label">Location</div>
+          <div id="event-location" class="tile-value">Phnom Penh, Sokha Hotel</div>
+        </div>
+        <div class="tile dress card">
+          <div class="tile-label">Dress Code</div>
+          <div id="dress-code" class="tile-value">Casual</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Speaker Section -->
+    <section id="speaker-section" class="card" aria-labelledby="speaker-heading">
+      <h2 id="speaker-heading">Speaker</h2>
+      <h3>Khoun Visal</h3>
+      <p>AI Researcher</p>
+    </section>
+
+    <!-- Event details -->
+    <section class="card" aria-labelledby="details-heading">
+      <h2 id="details-heading">Event Details</h2>
+      <p class="muted">
+        Join the Tech Innovators Conference for a day of cutting-edge talks, hands-on workshops, and game-changing networking with industry leaders.
+      </p>
+
+      <ul class="meta-list">
+        <li><strong>9:00 AM:</strong> Opening Remarks</li>
+        <li><strong>10:30 AM:</strong> Breakout Sessions</li>
+        <li><strong>01:00 PM:</strong> Lunch & Networking</li>
+        <li><strong>02:30 PM:</strong> Open Discussion</li>
+        <li><strong>05:00 PM:</strong> Closing Remarks</li>
+      </ul>
+    </section>
+
+    <!-- Venue Section -->
+    <section id="venue-section" class="card" aria-labelledby="venue-heading">
+      <h2 id="venue-heading">Venue</h2>
+      <div class="venue-container">
+        <img src="/Conference-Page/photo/sokha.jpg" alt="Sokha Hotel Phnom Penh exterior view" class="venue-image">
+        <div class="venue-details">
+          <h3>Sokha Hotel Phnom Penh</h3>
+          <p>Street Keo Chenda, Phum 1, Sangkat Chroy Changvar, Khan Chroy Changvar, Phnom Penh, Cambodia</p>
+          <p class="muted">A luxurious 5-star hotel located along the Mekong River, offering state-of-the-art conference facilities and breathtaking views.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP form -->
+    <section id="rsvp-section" class="card rsvp-form">
+      <h3>RSVP</h3>
+      <p class="muted">Please let us know if you'll attend. Responses will be sent by email</p>
+
+      <form action="/submit-form" method="post" enctype="text/plain">
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input id="name" name="Name" required />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="Email" type="email" required />
+        </div>
+
+        <div class="form-row">
+          <label for="attending">Attendance</label>
+          <select id="attending" name="Attendance">
+            <option value="Yes">Yes, I will attend</option>
+            <option value="No">No, I cannot make it</option>
+            <option value="Maybe">Maybe</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="guests">Number of guests</label>
+          <input id="guests" name="Guests" type="number" min="0" value="0" />
+        </div>
+
+        <div class="form-row">
+          <label for="notes">Dietary needs / Notes</label>
+          <textarea id="notes" name="Notes" rows="3"></textarea>
+        </div>
+
+        <div class="actions">
+          <button class="btn primary" type="submit">Send RSVP</button>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <div class="footer-text">© 2025 Tech Innovators Conference. All rights reserved.</div>
+    </footer>
+  </main>
+</body>
+</html>
